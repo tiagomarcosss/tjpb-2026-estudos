@@ -1,6 +1,6 @@
 # Contexto de Estudo · TJPB 2026
 
-**Atualizado em:** 18/11/2026 (17–18/11 só Anki; 18/11 à tarde, análise combinatória por conta própria) · **Semana do plano:** 4
+**Atualizado em:** 23/11/2026 (19–22/11 só Anki; Simulado 03 montado para hoje) · **Semana do plano:** 5
 
 > Arquivo substituído toda semana. Regras estudadas ficam em "regras-tjpb". Plano e conteúdo por semana ficam em "plano-tjpb".
 
@@ -259,6 +259,11 @@
   - **Decisões pendentes (perguntadas em 16/11):** (1) resumo de 1 página + Anki de arquitetura de computadores e fundamentos de programação agora, sem mexer na fila; (2) reescrever a Discursiva 01 no sábado 21/11.
 - **17/11 (ter) e 18/11 (qua, manhã) · Só Anki** (regra 7: dia mínimo, não é dia perdido). A fila não andou: teoria do H e bloco de hash seguem pendentes.
 - **18/11 (qua, tarde) · RLM: estudou análise combinatória por conta própria** (item 6 do mapa de RLM, Prioridade 2; puxada pelo erro de probabilidade com permutação na Q15 do Simulado 02). Sem bloco ainda: para sair da fila, falta bloco corrigido.
+- **19–22/11 (qui a dom) · Só Anki** (o Tiago contou em 23/11 que o fim de semana foi só Anki; 19–20/11 sem registro). A fila não andou. A reescrita da Discursiva 01 (sábado 21/11) não foi feita. O simulado de domingo passou para segunda.
+
+### Semana 5 (23–29/11)
+
+- **23/11 (seg) · Simulado 03 montado** (PC do trabalho): [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]] = 60 oficiais FGV de 2026, cargos de Desenvolvimento de Sistemas, na estrutura do TJPB. Base **AL-GO 2026 (Analista Legislativo – Desenvolvedor de Sistemas, Tipo 1)**: Português 1–10, RLM 15–20 e TI 41–70 sem as 3 de blockchain (fora do edital). Como a AL-GO tem só 6 de RLM e 30 de TI, completado com **13 de TI do caderno de Analista de Sistemas do mesmo concurso** e **4 de RLM da AMAZUL 2026** (porcentagem, regra de três, estatística, dízimas). Gabarito definitivo em `Correções/…_GABARITO-NAO-ABRIR.md`; cartão em PDF. **Discursiva 02** autoral (estudo de caso sobre testes: tipos/níveis, partição e valor-limite, pirâmide, TDD e CI), com espelho fechado. Inéditas que sobraram (para os próximos): AMAZUL quase inteira (Português 10, RLM 6, TI 30), AL-GO Analista de Sistemas (17 de TI), TCE-RR 2025, TJ-MS 2024.
 
 ---
 
@@ -384,7 +389,9 @@
 | Qua 18/11 | ✅ Tarde: análise combinatória (estudo próprio). Noite: **bloco de combinatória** (fixar enquanto está fresco) **ou** 🔴 hash (primeiro da fila de Específicas). 22:40: Anki + regras de 16/11 e 11/11 |
 | Qui 19/11 | 🔴 **Pagar o boleto de R$ 120** (último dia; sem agendamento). Almoço: 🔴 teoria do H, parte 1. 19h: 🔴 hash (se não for feito na quarta). 20h: POO |
 | Sáb 21/11 | Recuperação da fila + **reescrever a Discursiva 01 em 40 min** com a lista de entregas por item (meta: 28+), sem olhar a versão melhorada |
-| Dom 22/11 · 13h | **Simulado 03** (prova FGV de Desenvolvimento de Sistemas inédita: AL-GO 2026, AMAZUL 2026 ou TCE-RR 2025, na estrutura do TJPB) + discursiva nova. Anotar início e fim no cartão. Comparar com 30/60 (26 sem chutes), 17 firmes, 7 convictos, 5 certas riscadas |
+| Dom 22/11 · 13h | ⏸️ Não feito (fim de semana só Anki): **remarcado para seg 23/11** |
+| Seg 23/11 | **Simulado 03** (AL-GO 2026 + AMAZUL 2026, montado hoje) + **Discursiva 02** (testes). Anotar início e fim no cartão. Comparar com 30/60 (26 sem chutes), 17 firmes, 7 convictos, 5 certas riscadas, Discursiva 01 15/40 |
+| Ter 24/11 | Ler a correção do Simulado 03. Almoço: 🔴 teoria do H, parte 1. 19h: 🔴 bloco de hash. 20h: POO |
 
 - **Almoço (Português · Módulo 0 de base, combinado em 28/10; virou fila em 04/11):** A1 ✅ 28/10 · A2 ✅ 30/10 · B1 + B2 ✅ 05/11 · A3 ✅ 06/11 · B3 ✅ 09/11 (Módulo 0 concluído). Depois (ordem decidida em 09/11): **G semântica e reescrita (10–13/11) → H texto (16–20/11)** → D concordância (23–27/11) → F pontuação (30/11–04/12) → C período (07–11/12) → E regência, crase e colocação (14–18/12). Questões FGV só depois do Módulo 0; até lá, autorais básicas.
 

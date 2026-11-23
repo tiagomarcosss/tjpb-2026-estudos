@@ -14,31 +14,31 @@ Arquivos-mestre: [[plano-tjpb|📅 Plano]] · [[contexto-tjpb|🧭 Contexto e po
 
 > Esta seção é atualizada pelo Claude no início de cada sessão.
 
-**Quarta, 18/11/2026 · Semana 4 · faltam 67 dias para a prova**
+**Segunda, 23/11/2026 · Semana 5 · faltam 62 dias para a prova**
 
-> 🔴 **Boleto da inscrição: pagar AMANHÃ, qui 19/11** (R$ 120; último dia; agendamento, transferência e cartão não valem).
-
-> **Fila primeiro (regra de 04/11):** 17/11 e a manhã de hoje foram só Anki (dia mínimo, sem culpa); a fila não andou. Português → **teoria do H** · Específicas → **hash** → POO. Hoje à tarde: **análise combinatória** (RLM) estudada por conta própria; falta o bloco para fechar.
+> 🎯 **Hoje é dia de SIMULADO 03** (o de domingo passou para hoje). 19–22/11: só Anki (regra 7: dia mínimo, sem culpa). A fila não andou desde 16/11 e continua igual.
 
 | Horário | O que fazer | Onde |
 |---|---|---|
-| Tarde | ✅ Análise combinatória (estudo próprio) | [[RLM]] |
-| Bloco 1 · 19h | **Bloco de combinatória** (fixar enquanto está fresco; só esse assunto). Pedir ao Claude | [[RLM]] |
-| Bloco 2 · 20h | 🔴 **Hash**: responder o bloco de 8 questões (teoria já dada). Protocolo anti-riscar. Se o cansaço bater, fica para amanhã 19h | `QUESTÕES NÃO OFICIAIS/Provas/2026-11-10_Semana-03_Bloco-03_Tabelas-Hash.pdf` · [[resumo-tabelas-hash]] |
-| Revisão · 22:40 | Regras 📌 de 16/11 e 11/11 (abaixo) + Anki do dia | [[regras-tjpb]] |
+| Objetiva · ~3h30 | **Simulado 03**: 60 oficiais FGV de Desenvolvimento de Sistemas (AL-GO 2026 + AMAZUL 2026), na estrutura do TJPB. Imprimir o cartão. Anotar início e fim | [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]] (PDF na mesma pasta) |
+| Discursiva · ~1h15 | **Discursiva 02** (estudo de caso autoral). Abrir só na hora. Lista de entregas por item antes do rascunho | `QUESTÕES NÃO OFICIAIS/Provas/2026-11-23_Semana-05_Discursiva-02_Estudo-de-Caso.pdf` |
+| Depois | Mandar as respostas (`1-A, 2-?C…`) + fotos do caderno, do cartão e da folha definitiva → correção em PDF | Chat |
+| Revisão · 22:40 | Só Anki (dia de simulado não tem revisão extra) | |
 
-**Amanhã (qui 19/11):** 🔴 boleto · almoço: teoria do H, parte 1 (finalidade do segmento primeiro) · 19h: hash (se não sair hoje) · 20h: POO.
+**Comparar com:** Simulado 02 = 30/60 (26 sem chutes) · 17 firmes · 7 convictos · 5 certas riscadas · Discursiva 01 = 15/40.
+
+**Amanhã (ter 24/11), pela fila:** almoço: 🔴 teoria do H, parte 1 (finalidade do segmento primeiro) · 19h: 🔴 hash (bloco de 8) · 20h: POO.
 
 **Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **hash** → POO → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
 
-**Pendente:** 🔴 **boleto até qui 19/11** · sincronizar o Anki com o AnkiWeb · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores (4/10 no Simulado 02), sem mexer na fila; (2) reescrever a Discursiva 01 no sábado 21/11.
+**Pendente:** ❓ **confirmar se o boleto da inscrição foi pago até 19/11** · sincronizar o Anki com o AnkiWeb · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores (4/10 no Simulado 02), sem mexer na fila; (2) reescrever a Discursiva 01 (não feita no sábado 21/11).
 
 ### 🔁 Revisão espaçada de hoje
 
-Regras com ~1 dia (não há de 17/11 → **16/11**: Simulado 02 e Discursiva 01) e ~7 dias (**11/11**: listas, árvores e APF funções de dados). ~30 dias: não há regras de 19/10 (as primeiras, de 21/10, entram na sexta 20/11).
+Regras com ~1 e ~7 dias (não há de 22/11 nem de 17–21/11 → **16/11**: Simulado 02 e Discursiva 01) e ~30 dias (**24/10**: Eng. Software UNIVESP, aulas 01–05). Hoje é dia de simulado: fica para amanhã, se quiser.
 
 ```query
-path:regras-tjpb ("[16/11]" OR "[11/11]")
+path:regras-tjpb ("[16/11]" OR "[24/10]")
 ```
 
 ---
