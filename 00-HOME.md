@@ -27,7 +27,7 @@ Arquivos-mestre: [[plano-tjpb|📅 Plano]] · [[contexto-tjpb|🧭 Contexto e po
 
 **Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **hash** → POO → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
 
-**Pendente:** ❓ **Simulado 03 (23/11) foi feito?** Sem registro · ❓ **boleto da inscrição pago até 19/11?** · Anki: 112 vencidos (Português ~67) e 1 cartão em branco no APF · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
+**Pendente:** 📝 **Simulado 03 + Discursiva 02 nesta semana** (já montados, gabarito fechado: [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]]) · ✅ boleto pago · Anki: 112 vencidos (Português ~67) e 1 cartão em branco no APF · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
 
 ### 🔁 Revisão espaçada de hoje
 
