@@ -14,31 +14,27 @@ Arquivos-mestre: [[plano-tjpb|📅 Plano]] · [[contexto-tjpb|🧭 Contexto e po
 
 > Esta seção é atualizada pelo Claude no início de cada sessão.
 
-**Segunda, 23/11/2026 · Semana 5 · faltam 62 dias para a prova**
+**Segunda, 30/11/2026 · Semana 6 · faltam 55 dias para a prova**
 
-> 🎯 **Hoje é dia de SIMULADO 03** (o de domingo passou para hoje). 19–22/11: só Anki (regra 7: dia mínimo, sem culpa). A fila não andou desde 16/11 e continua igual.
+> ✅ **Almoço: Anki feito** (61 revisões, 12h11–13h04, 15 por matéria). A fila não anda desde 16/11: H e hash seguem como próximos.
 
 | Horário | O que fazer | Onde |
 |---|---|---|
-| Objetiva · ~3h30 | **Simulado 03**: 60 oficiais FGV de Desenvolvimento de Sistemas (AL-GO 2026 + AMAZUL 2026), na estrutura do TJPB. Imprimir o cartão. Anotar início e fim | [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]] (PDF na mesma pasta) |
-| Discursiva · ~1h15 | **Discursiva 02** (estudo de caso autoral). Abrir só na hora. Lista de entregas por item antes do rascunho | `QUESTÕES NÃO OFICIAIS/Provas/2026-11-23_Semana-05_Discursiva-02_Estudo-de-Caso.pdf` |
-| Depois | Mandar as respostas (`1-A, 2-?C…`) + fotos do caderno, do cartão e da folha definitiva → correção em PDF | Chat |
-| Revisão · 22:40 | Só Anki (dia de simulado não tem revisão extra) | |
-
-**Comparar com:** Simulado 02 = 30/60 (26 sem chutes) · 17 firmes · 7 convictos · 5 certas riscadas · Discursiva 01 = 15/40.
-
-**Amanhã (ter 24/11), pela fila:** almoço: 🔴 teoria do H, parte 1 (finalidade do segmento primeiro) · 19h: 🔴 hash (bloco de 8) · 20h: POO.
+| Almoço | ✅ Anki: Português, RLM, Eng. Software e APF/SAFe/Testes (15 cada) | Anki |
+| Bloco 1 · 19h | 🔴 **Hash**: só responder o bloco de 8 (teoria já dada) | `2026-11-10_Semana-03_Bloco-03_Tabelas-Hash` + [[resumo-tabelas-hash]] |
+| Bloco 2 · 20h | 🔴 **Teoria do H, parte 1** (finalidade do segmento, tese × argumento × exemplo), no lugar do almoço que foi para o Anki | Chat |
+| Revisão · 22:40 | Anki do que não abriu hoje (Algoritmos 2 · Estratégia de prova 3) + regras da revisão espaçada abaixo | Anki + query |
 
 **Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **hash** → POO → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
 
-**Pendente:** ❓ **confirmar se o boleto da inscrição foi pago até 19/11** · sincronizar o Anki com o AnkiWeb · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores (4/10 no Simulado 02), sem mexer na fila; (2) reescrever a Discursiva 01 (não feita no sábado 21/11).
+**Pendente:** ❓ **Simulado 03 (23/11) foi feito?** Sem registro · ❓ **boleto da inscrição pago até 19/11?** · Anki: 112 vencidos (Português ~67) e 1 cartão em branco no APF · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
 
 ### 🔁 Revisão espaçada de hoje
 
-Regras com ~1 e ~7 dias (não há de 22/11 nem de 17–21/11 → **16/11**: Simulado 02 e Discursiva 01) e ~30 dias (**24/10**: Eng. Software UNIVESP, aulas 01–05). Hoje é dia de simulado: fica para amanhã, se quiser.
+Regras com ~1 e ~7 dias (não há de 23–29/11 → **16/11**: Simulado 02 e Discursiva 01) e ~30 dias (**30/10**: Português A2 e estimativa ágil).
 
 ```query
-path:regras-tjpb ("[16/11]" OR "[24/10]")
+path:regras-tjpb ("[16/11]" OR "[30/10]")
 ```
 
 ---

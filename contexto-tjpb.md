@@ -1,6 +1,6 @@
 # Contexto de Estudo · TJPB 2026
 
-**Atualizado em:** 23/11/2026 (19–22/11 só Anki; Simulado 03 montado para hoje) · **Semana do plano:** 5
+**Atualizado em:** 30/11/2026 (Anki no almoço; 24–29/11 sem registro; Simulado 03 sem registro de feito) · **Semana do plano:** 6
 
 > Arquivo substituído toda semana. Regras estudadas ficam em "regras-tjpb". Plano e conteúdo por semana ficam em "plano-tjpb".
 
@@ -264,6 +264,16 @@
 ### Semana 5 (23–29/11)
 
 - **23/11 (seg) · Simulado 03 montado** (PC do trabalho): [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]] = 60 oficiais FGV de 2026, cargos de Desenvolvimento de Sistemas, na estrutura do TJPB. Base **AL-GO 2026 (Analista Legislativo – Desenvolvedor de Sistemas, Tipo 1)**: Português 1–10, RLM 15–20 e TI 41–70 sem as 3 de blockchain (fora do edital). Como a AL-GO tem só 6 de RLM e 30 de TI, completado com **13 de TI do caderno de Analista de Sistemas do mesmo concurso** e **4 de RLM da AMAZUL 2026** (porcentagem, regra de três, estatística, dízimas). Gabarito definitivo em `Correções/…_GABARITO-NAO-ABRIR.md`; cartão em PDF. **Discursiva 02** autoral (estudo de caso sobre testes: tipos/níveis, partição e valor-limite, pirâmide, TDD e CI), com espelho fechado. Inéditas que sobraram (para os próximos): AMAZUL quase inteira (Português 10, RLM 6, TI 30), AL-GO Analista de Sistemas (17 de TI), TCE-RR 2025, TJ-MS 2024.
+- **24–29/11 · Sem registro no Claude.** Pelo histórico do Anki: 23/11 (25 revisões) e 25/11 (9 revisões + limite de 15 revisões/dia por matéria configurado). Simulado 03 e Discursiva 02 **sem registro de feitos** (gabarito ainda fechado). A fila não andou.
+
+### Semana 6 (30/11–06/12)
+
+- **30/11 (seg, almoço, 12h11–13h04) · Anki: 61 revisões**, 15 em cada matéria (Português, RLM, Eng. Software, APF/SAFe/Testes); 43 eram cartões de erro.
+  - **1 "Errei":** RUP × ágil (iterativo e incremental ≠ ágil; RUP é dirigido a planos), recuperado na hora.
+  - **"Difícil" concentrado em:** RLM dedução e quantificadores 8/9 (cadeia de condicionais, "ou… ou", contrapositiva de "todo", validade × verdade) · APF 6/10 (ALI × AIE, RLR, contar EE) · Requisitos 5/5 (TDD × ATDD × BDD) · Estimativa 3/4 (velocidade, Delphi) · modelo em V e protótipo descartável. Batem com os pontos fracos.
+  - **Firmes ("Bom"):** Português 14/15 (texto e coesão 8/8), SAFe 3/3, testes 2/2, Venn, combinatória, sequencial.
+  - Ficaram **112 vencidos** (Português ~67: classes 15, sintaxe 11, regência 10, semântica 8, pronomes 7, concordância 6). O limite de 15/matéria esconde a pilha. Concordância (D, 2ª da fila de Português) não abriu.
+  - **Cartão em branco** no `04 APF, SAFe e Testes::01 APF` (Frente e Verso vazios, já com revisão): não apagar sem perguntar.
 
 ---
 
@@ -392,6 +402,8 @@
 | Dom 22/11 · 13h | ⏸️ Não feito (fim de semana só Anki): **remarcado para seg 23/11** |
 | Seg 23/11 | **Simulado 03** (AL-GO 2026 + AMAZUL 2026, montado hoje) + **Discursiva 02** (testes). Anotar início e fim no cartão. Comparar com 30/60 (26 sem chutes), 17 firmes, 7 convictos, 5 certas riscadas, Discursiva 01 15/40 |
 | Ter 24/11 | Ler a correção do Simulado 03. Almoço: 🔴 teoria do H, parte 1. 19h: 🔴 bloco de hash. 20h: POO |
+| 24–29/11 | ⏸️ Sem registro (Anki em 25/11). Simulado 03 sem registro de feito |
+| Seg 30/11 | ✅ Almoço: Anki (61). 19h: 🔴 bloco de hash (8). 20h: 🔴 teoria do H, parte 1. 22:40: Anki de Algoritmos e Estratégia + regras de 16/11 e 30/10 |
 
 - **Almoço (Português · Módulo 0 de base, combinado em 28/10; virou fila em 04/11):** A1 ✅ 28/10 · A2 ✅ 30/10 · B1 + B2 ✅ 05/11 · A3 ✅ 06/11 · B3 ✅ 09/11 (Módulo 0 concluído). Depois (ordem decidida em 09/11): **G semântica e reescrita (10–13/11) → H texto (16–20/11)** → D concordância (23–27/11) → F pontuação (30/11–04/12) → C período (07–11/12) → E regência, crase e colocação (14–18/12). Questões FGV só depois do Módulo 0; até lá, autorais básicas.
 
