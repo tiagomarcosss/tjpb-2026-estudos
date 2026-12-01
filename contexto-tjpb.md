@@ -1,6 +1,6 @@
 # Contexto de Estudo · TJPB 2026
 
-**Atualizado em:** 30/11/2026 (Anki no almoço; 24–29/11 sem registro; Simulado 03 fica para esta semana; boleto pago) · **Semana do plano:** 6
+**Atualizado em:** 30/11/2026, noite (Anki no almoço; **bloco de hash corrigido: 6/8, hash sai da fila**; teoria do H parte 1 enviada; Simulado 03 fica para esta semana; boleto pago) · **Semana do plano:** 6
 
 > Arquivo substituído toda semana. Regras estudadas ficam em "regras-tjpb". Plano e conteúdo por semana ficam em "plano-tjpb".
 
@@ -274,6 +274,11 @@
   - "Bom" em Português 14/15 (texto e coesão 8/8), SAFe, testes, Venn, combinatória e sequencial.
   - Ficaram **112 vencidos** (Português ~67: classes 15, sintaxe 11, regência 10, semântica 8, pronomes 7, concordância 6). O limite de 15/matéria esconde a pilha. Concordância (D, 2ª da fila de Português) não abriu.
   - **Cartão em branco** no `04 APF, SAFe e Testes::01 APF` (Frente e Verso vazios, já com revisão): não apagar sem perguntar.
+- **30/11 (seg, noite) · Hash: revisão da teoria no chat + bloco corrigido: 6/8 (75%)** (`2026-11-10_Semana-03_Bloco-03_Tabelas-Hash`, resolvido no PdfCraft). Antes do bloco, tirou dúvidas: `mod` = resto (o resto define a posição inicial), inserção com mod 10 nos dois tratamentos, fator de carga; ligou hash a `dict` do Python e `Map`/objeto do JS.
+  - **Acertos:** conceitos 4/4 (fator de carga, hash constante = O(n), hash × TreeMap, remoção com lápide) e equals × hashCode, todos firmes. Sondagem linear (Q2) certa **com dúvida** entre 4 e 3 posições examinadas.
+  - **Erros (2, convictos):** **Q1** desenhou a lista certa (17 → 10 → 24) e circulou a alternativa com os mesmos números em ordem crescente (erro de conferência, não de conteúdo) · **Q7** marcou KeyError para lista como chave no Python (é TypeError: lista mutável não tem hash; KeyError só na leitura).
+  - Comparação: listas 8/10 → árvores 5/10 e treino 12/15 → hash 6/8. Simulado 02: hash (Q29) já certa e firme. **Hash sai da fila.** Correção em PDF: `QUESTÕES NÃO OFICIAIS/Correções/2026-11-10_Semana-03_Bloco-03_Tabelas-Hash_CORRECAO.pdf`.
+  - Ferramentas: instalou o **PdfCraft** para riscar PDF (o editor de atalhos da versão 0.23 está desativado; lápis e borracha pelo Ctrl+K). Eu leio as marcas renderizando o PDF salvo.
 
 ---
 
@@ -309,6 +314,7 @@
 0f. **Fundamentos · arquitetura de computadores e programação (novo, 16/11; ainda não estudado, ⚪ na Semana 10):** 4/10 no simulado. Não sabia: carry × overflow, soma binária, octal → binário, gargalo de Von Neumann (riscou a certa), compilação × interpretação, função × procedimento. Anotou: "estudei na facu e não lembro". Aguardando decisão sobre resumo de 1 página + Anki.
 0. **Estratégia "INCORRETA" (vale para todas as disciplinas; subiu em 05/11):** errada em 3 sessões seguidas (30/10 estimativa, 04/11 testes, 05/11 Português Q7 e Q14). Sempre marca ou deixa candidata uma alternativa **verdadeira**, sem V/F escrito. Pela pesquisa de 05/11, ~25% do Português FGV é negativo. Regra: V/F ao lado das 5 e circular a F. **06/11 (A3): voltou a escrever V/F (✓) em 3 das 4 negativas; 2/4, e os erros foram de conteúdo.** Manter no simulado de 08/11 **16/11: melhorou.** Nas 4 negativas do simulado (Q3, Q6, Q7, Q8) marcou ✓ nas verdadeiras; acertou 2 e errou 2 por conteúdo (causa inventada; espiar × expiar), não pelo método (1/2 para sair).
 0b. **Árvores (atualizado 11/11, treino 12/15):** busca na BST 3/3 e remoção (sucessor/antecessor) 3/3 no treino, depois de 0/2 no diagnóstico (**1/2 para sair**). Continua: **folha no nível 1 esquecida 2× seguidas** (F no diagnóstico, T no treino): ler os nós um a um e conferir folhas + internos = total · **n − 1 arestas vale para n-ária** (marcou falso) · **altura recursiva: `None → −1` = arestas** (contou nós, com pontinho). Recursão: contar folhas errou no diagnóstico, contar internos acertou no treino. Firmes: percursos, AVL, degeneração, altura mín./máx., desenhar a árvore antes (6/6 no treino)
+0g. **Hash (novo, 30/11, bloco 6/8):** **Python: lista como chave = TypeError** (marcou KeyError; KeyError só na leitura de chave ausente) · **conferir a ordem** da lista encadeada contra o rascunho (desenhou certo e circulou a ordem crescente) · posições examinadas na sondagem "contando a inicial" (acertou com dúvida). Firmes: fator de carga, pior caso O(n), equals × hashCode, hash × TreeMap, lápide.
 1. **Big-O (novo, 06/11):** bloco 7/12. **Sequência × aninhado** (multiplicou dois O(n) em sequência) · hash O(1) só no caso médio · O × Ω × Θ ("?") · dois ponteiros = O(n) (tomou por Fibonacci) · merge sort O(n log n) ("?"). Soma × multiplicação: errou no chat, acertou no bloco (Q2, com dúvida; 1/2 para sair). Firmes: triângulo, recursão com laço, m · n, melhor × pior caso
 1. Testes · técnicas de projeto de casos (novo, 04/11): 0/4. **Simulado 09/11 (Q32):** pôs X na definição verdadeira de teste de integração (I/II/III/IV todas certas). Causa, explicada por ele: **trocou o nome dos níveis da pirâmide** (achou que integração era o topo, o fluxo inteiro; isso é E2E). Não foi desconfiança de pegadinha. Valor-limite, partição de equivalência, caixa-branca × preta e estático × dinâmico com "?"; cobertura de decisões errada (1 caso True ≠ 100% de decisões). Também: confirmação × regressão invertidos e princípio "presença, não ausência" julgado falso. Níveis, alfa/beta, carga/estresse, stub/driver, ciclomática e pirâmide: ok
 2. SAFe (novo, 06/11): 9/12, mas 7 acertos com dúvida. **Papéis RTE × Product Management** (facilita × prioriza) · **voto de confiança baixo** = os times retrabalham o plano no evento · **CD Pipeline** (Exploration = o quê; Deployment = produção) e deploy × release · System × Solution Demo ("?"). Firmes: hierarquia do backlog e ART
@@ -350,7 +356,9 @@
 
 | # | Item | Nível | Situação |
 |---|---|---|---|
-| 12 | **Hash** (Semana 3) | 🔴 | **Próximo de Específicas (último da fila). Teoria dada em 11/11 (noite): [[resumo-tabelas-hash]].** O diagnóstico vira o bloco do assunto. Diagnóstico pronto (`2026-11-10_Semana-03_Bloco-03_Tabelas-Hash`, 8 questões). Falta responder e corrigir. Não depende de árvores |
+| → | **POO** (Semana 3) | 🔴 | **Próximo de Específicas** (fila vazia desde 30/11; segue o plano da Semana 3: POO → SOLID → GoF). Composição × agregação entra aqui. Depois, Semana 4 (relacional e SQL) |
+
+- ✅ **Hash saiu da fila em 30/11** (teoria de 11/11 + revisão no chat + bloco 6/8; chave mutável no Python e conferir a ordem da lista contra o rascunho ficam como ponto fraco).
 
 - ✅ **APF funções de dados saiu da fila em 11/11** (teoria de 03/11 + bloco 5/8; ALI × AIE pela origem, tabela de código e "todo AIE é ALI de outra aplicação" ficam como ponto fraco).
 - ✅ **Árvores saiu da fila em 11/11** (diagnóstico 5/10 + teoria mínima na correção + treino 12/15; busca e remoção 3/3 cada; folha no nível 1, n − 1 arestas em n-ária e altura com −1 ficam como ponto fraco).
@@ -403,7 +411,8 @@
 | Seg 23/11 | **Simulado 03** (AL-GO 2026 + AMAZUL 2026, montado hoje) + **Discursiva 02** (testes). Anotar início e fim no cartão. Comparar com 30/60 (26 sem chutes), 17 firmes, 7 convictos, 5 certas riscadas, Discursiva 01 15/40 |
 | Ter 24/11 | Ler a correção do Simulado 03. Almoço: 🔴 teoria do H, parte 1. 19h: 🔴 bloco de hash. 20h: POO |
 | 24–29/11 | ⏸️ Sem registro (Anki em 25/11). Simulado 03 não feito: fica para esta semana (30/11–06/12) |
-| Seg 30/11 | ✅ Almoço: Anki (61). 19h: 🔴 bloco de hash (8). 20h: 🔴 teoria do H, parte 1. 22:40: Anki de Algoritmos e Estratégia + regras de 16/11 e 30/10 |
+| Seg 30/11 | ✅ Almoço: Anki (61). ✅ 19h: 🔴 bloco de hash (**6/8**; hash saiu da fila). 20h: 🔴 teoria do H, parte 1 (enviada no chat) + 3 questões de fixação. 22:40: refazer Q1 e Q7 do hash sem olhar + regras de 30/11, 16/11 e 30/10 + Anki |
+| Ter 01/12 | Almoço: 🔴 teoria do H, parte 2 (tipologia e narrador), se a parte 1 tiver saído na segunda. 19h: 🔴 **POO** (teoria). 20h: bloco de POO. Escolher o dia do **Simulado 03 + Discursiva 02** nesta semana |
 
 - **Almoço (Português · Módulo 0 de base, combinado em 28/10; virou fila em 04/11):** A1 ✅ 28/10 · A2 ✅ 30/10 · B1 + B2 ✅ 05/11 · A3 ✅ 06/11 · B3 ✅ 09/11 (Módulo 0 concluído). Depois (ordem decidida em 09/11): **G semântica e reescrita (10–13/11) → H texto (16–20/11)** → D concordância (23–27/11) → F pontuação (30/11–04/12) → C período (07–11/12) → E regência, crase e colocação (14–18/12). Questões FGV só depois do Módulo 0; até lá, autorais básicas.
 

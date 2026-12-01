@@ -1,7 +1,7 @@
 ---
 tipo: bloco
 fonte: autoral
-status: pendente
+status: corrigido
 disciplina: ["Algoritmos, POO, SOLID e GoF"]
 assunto: "Estruturas de dados: tabelas hash (função hash, colisões, encadeamento, sondagem linear, fator de carga, hashCode/equals) (diagnóstico)"
 semana: 3

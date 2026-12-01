@@ -358,6 +358,12 @@
 - [16/11] Vetor (estático ou dinâmico): inserir ou remover no meio = O(n) por causa do deslocamento; "dinâmico" só resolve o tamanho. Lista duplamente encadeada com o ponteiro do nó = O(1). Palavra "ponteiro" ou "nó já localizado" = lista encadeada.
 - [16/11] Composição = a parte não existe sem o todo ("só existe se", "excluído junto") · agregação = a parte sobrevive sozinha.
 - [16/11] UML: sequência = ordem das mensagens no tempo · comunicação = vínculos entre objetos · objetos = instâncias com valores num instante · classes = tipos.
+- [30/11] Hash: `k mod m` = RESTO da divisão (sempre de 0 a m − 1) = posição INICIAL da chave. mod 10 = último dígito · mod 7 = tirar o maior múltiplo de 7 (14 mod 7 = 0). Fazer a tabelinha "chave → resto" antes das alternativas.
+- [30/11] Encadeamento com inserção no FIM = ordem de chegada (17 → 10 → 24), nunca ordem crescente: lista encadeada não ordena. Duas alternativas com os mesmos elementos: comparar posição a posição com o rascunho (desenhei certo e circulei a ordem crescente, Q1).
+- [30/11] Sondagem linear, "posições examinadas contando a inicial" = a casa de partida + as ocupadas + a livre onde a chave ficou (11 com mod 10 após 31, 41, 52: 1, 2, 3, 4 = 4). A busca faz o mesmo caminho e para na 1ª vazia; remoção = lápide "removido".
+- [30/11] Fator de carga α = chaves ÷ posições = média de chaves por posição (1.500 ÷ 2.000 = 0,75), não "75% cheia" nem fração livre. Encadeamento: α pode passar de 1 · endereçamento aberto: não. Passou do limite (HashMap: 0,75) → rehash, e a busca média segue O(1). Hash que devolve constante = uma lista só = O(n).
+- [30/11] Python: chave de dict/set precisa ser IMUTÁVEL (int, str, tupla, frozenset). Lista/dict/set como chave → `TypeError: unhashable type: 'list'`; chave composta = tupla. **KeyError = LER chave ausente; atribuir `d[k] = v` nunca dá KeyError** (marquei KeyError na Q7). JS converte a chave do objeto em string; Python não converte.
+- [30/11] Java HashSet/HashMap: hashCode() escolhe a posição, equals() compara dentro dela. equals sem hashCode → dois objetos "iguais" no Set (size 2). Chave exata = hash · ordem/faixa ("entre duas datas") = árvore balanceada (TreeMap).
 
 ## Banco de Dados e SQL
 - [09/11] Chave primária determina todos os demais atributos (a → b, a → c, a → d). Dependência entre não chave (b → c) é transitiva e viola a 3FN.

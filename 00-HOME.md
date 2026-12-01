@@ -21,11 +21,11 @@ Arquivos-mestre: [[plano-tjpb|📅 Plano]] · [[contexto-tjpb|🧭 Contexto e po
 | Horário | O que fazer | Onde |
 |---|---|---|
 | Almoço | ✅ Anki: Português, RLM, Eng. Software e APF/SAFe/Testes (15 cada) | Anki |
-| Bloco 1 · 19h | 🔴 **Hash**: só responder o bloco de 8 (teoria já dada) | `2026-11-10_Semana-03_Bloco-03_Tabelas-Hash` + [[resumo-tabelas-hash]] |
+| Bloco 1 · 19h | ✅ **Hash: 6/8** (saiu da fila) | [[2026-11-10_Semana-03_Bloco-03_Tabelas-Hash_CORRECAO]] |
 | Bloco 2 · 20h | 🔴 **Teoria do H, parte 1** (finalidade do segmento, tese × argumento × exemplo), no lugar do almoço que foi para o Anki | Chat |
 | Revisão · 22:40 | Anki do que não abriu hoje (Algoritmos 2 · Estratégia de prova 3) + regras da revisão espaçada abaixo | Anki + query |
 
-**Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **hash** → POO → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
+**Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **POO** → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
 
 **Pendente:** 📝 **Simulado 03 + Discursiva 02 nesta semana** (já montados, gabarito fechado: [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]]) · ✅ boleto pago · Anki: 112 vencidos (Português ~67) e 1 cartão em branco no APF · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
 
