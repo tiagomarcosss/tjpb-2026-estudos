@@ -14,27 +14,27 @@ Arquivos-mestre: [[plano-tjpb|📅 Plano]] · [[contexto-tjpb|🧭 Contexto e po
 
 > Esta seção é atualizada pelo Claude no início de cada sessão.
 
-**Segunda, 30/11/2026 · Semana 6 · faltam 55 dias para a prova**
+**Terça, 01/12/2026 · Semana 6 · faltam 54 dias para a prova**
 
-> ✅ **Almoço: Anki feito** (61 revisões, 12h11–13h04, 15 por matéria). A fila não anda desde 16/11: H e hash seguem como próximos.
+> Ontem: hash 6/8 (saiu da fila) e teoria do H parte 1 no chat. Específicas segue o plano da Semana 3: **POO** é o próximo.
 
 | Horário | O que fazer | Onde |
 |---|---|---|
-| Almoço | ✅ Anki: Português, RLM, Eng. Software e APF/SAFe/Testes (15 cada) | Anki |
-| Bloco 1 · 19h | ✅ **Hash: 6/8** (saiu da fila) | [[2026-11-10_Semana-03_Bloco-03_Tabelas-Hash_CORRECAO]] |
-| Bloco 2 · 20h | 🔴 **Teoria do H, parte 1** (finalidade do segmento, tese × argumento × exemplo), no lugar do almoço que foi para o Anki | Chat |
-| Revisão · 22:40 | Anki do que não abriu hoje (Algoritmos 2 · Estratégia de prova 3) + regras da revisão espaçada abaixo | Anki + query |
+| Almoço | 🔴 **Teoria do H, parte 2** (tipologia: narração × descrição × informação, funções da descrição, tipos de narrador, fases do enredo) | Chat |
+| Bloco 1 · 19h | 🔴 **POO: teoria** (herança, polimorfismo: sobrecarga × sobrescrita, encapsulamento, abstração, interface × classe abstrata, composição × agregação) | Chat · [[Algoritmos, POO, SOLID e GoF]] |
+| Bloco 2 · 20h | 🔴 **Bloco de POO** (15 questões, só POO, com leitura de código) | `QUESTÕES NÃO OFICIAIS/Provas/` |
+| Revisão · 22:40 | Refazer Q1 e Q7 do hash sem olhar + regras da revisão espaçada abaixo + Anki | Anki + query |
 
-**Fila:** Português → **H. Texto** (teoria em 2 partes + 3º bloco com outra prova FGV) → D concordância · Específicas → **POO** → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
+**Fila:** Português → **H. Texto** (parte 2 da teoria + 3º bloco com outra prova FGV) → D concordância · Específicas → **POO** → SOLID → GoF · RLM → **combinatória (falta bloco)** → probabilidade.
 
-**Pendente:** 📝 **Simulado 03 + Discursiva 02 nesta semana** (já montados, gabarito fechado: [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]]) · ✅ boleto pago · Anki: 112 vencidos (Português ~67) e 1 cartão em branco no APF · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
+**Pendente:** 📝 **escolher o dia do Simulado 03 + Discursiva 02 nesta semana** (já montados, gabarito fechado: [[2026-11-23_Semana-05_Simulado-03_FGV-60q_PROVA]]) · Anki vencido · **decidir:** (1) resumo de 1 página + Anki de arquitetura de computadores; (2) reescrever a Discursiva 01.
 
 ### 🔁 Revisão espaçada de hoje
 
-Regras com ~1 e ~7 dias (não há de 23–29/11 → **16/11**: Simulado 02 e Discursiva 01) e ~30 dias (**30/10**: Português A2 e estimativa ágil).
+Regras com ~1 dia (**30/11**: hash) e ~30 dias (**03/11**: APF e Venn). Não há regras de ~7 dias (23–29/11); as de 16/11 foram revistas ontem.
 
 ```query
-path:regras-tjpb ("[16/11]" OR "[30/10]")
+path:regras-tjpb ("[30/11]" OR "[03/11]")
 ```
 
 ---
