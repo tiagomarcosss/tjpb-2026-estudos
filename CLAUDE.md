@@ -18,7 +18,7 @@ Você é meu professor e corretor. Responda sempre em português do Brasil, dire
 | `simulados/` | Um arquivo por simulado de domingo (placar e erros por disciplina) | Criar um por simulado |
 | `discursivas/` | Fotos das discursivas e suas correções | Criar correção ao lado da foto |
 | `resumos/` | Mapas e resumos teóricos por disciplina (ex.: `mapa-engenharia-de-software.md`) | Criar ou complementar quando eu pedir |
-| `QUESTÕES NÃO OFICIAIS/` (dentro desta pasta) | Blocos autorais em `Provas/` (`.md`, `.pdf`, `.okular`) e correções em `Correções/` | Criar arquivos novos, nunca sobrescrever |
+| `QUESTÕES NÃO OFICIAIS/` (dentro desta pasta) | Blocos autorais em `Provas/` (`.md` e `.pdf`) e correções em `Correções/` | Criar arquivos novos, nunca sobrescrever |
 | `PROVAS OFICIAIS (estudo)/` (dentro desta pasta) | Provas oficiais: PDF original e prova em .md em `Provas/`; `_CORRECAO_vN.md` em `Correções/` | Criar arquivos novos; nova versão da correção = novo arquivo `_vN+1` |
 | `00-HOME.md` | Página inicial do Obsidian: seção "Hoje", disciplinas e painéis | Atualizar só a seção "📍 Hoje" no início de cada sessão |
 | `disciplinas/` | Uma nota por disciplina (material + painel filtrado) | Acrescentar links de material novo |
@@ -113,7 +113,7 @@ Estudo em dois PCs, cada um com uma conta GitHub diferente. Commits e pushes sae
    `QUESTÕES NÃO OFICIAIS/Provas/AAAA-MM-DD_Semana-XX_Bloco-XX_Assunto.md`
    - Se já existir arquivo com o mesmo nome, incrementar o número do bloco.
    - Terminar o arquivo com a tabela "Minhas respostas" (vazia).
-4. **Respostas:** eu respondo no chat (formato `1-X, 2-X...`) ou anotando no Okular (arquivo `.okular` ao lado do `.md`, em `Provas/`).
+4. **Respostas:** eu respondo no chat (formato `1-X, 2-X...`) ou anotando direto no PDF do bloco (arquivo `.okular` não é mais usado, decisão de 01/12).
 5. **Correção:** salvar `..._CORRECAO.md` (e o `.pdf`) na subpasta `Correções/` da mesma pasta do bloco (com `acertos` e `total`), mudar o `status` do bloco para `corrigido` e resumir no chat.
 6. **Atualizar automaticamente** `contexto-tjpb.md` e `regras-tjpb.md` (ver abaixo) e dizer em 2–3 linhas o que mudou.
 
@@ -176,18 +176,16 @@ Se eu disser "sem atualizar", pular esta etapa.
 
 ---
 
-## Como ler anotações do Okular
+## Como ler minhas anotações no PDF
 
-O arquivo `.okular` é um ZIP com `metadata.xml`. As anotações a caneta (`annotation type="6"`, `<ink>`) têm coordenadas normalizadas (0–1) por página.
+> **01/12:** não uso mais arquivo `.okular`. As anotações ficam salvas dentro do próprio PDF (anotações `Ink`), ou eu respondo no chat.
 
-1. Extrair para o scratchpad (nunca dentro da pasta de estudos).
-2. Renderizar os traços em PNG (Python + PIL, `python3 -I` no Linux ou `python -I` no Windows) e visualizar.
+1. Renderizar as páginas do PDF anotado em PNG no scratchpad (nunca dentro da pasta de estudos). Linux: `pdftoppm -png` (já desenha as anotações). Windows, sem Python: Node + `pdfjs-dist` + `@napi-rs/canvas` instalados no scratchpad (`annotationMode: ENABLE`).
+2. Visualizar as imagens.
 3. Priorizar as respostas escritas na tabela "Minhas respostas". Usar círculos, X e anotações no texto para entender o raciocínio.
 4. Se alguma resposta estiver ambígua, perguntar antes de corrigir.
 
 **Legenda das minhas marcas:** círculo na letra = resposta final · risco/X = alternativa eliminada · **pontinho ao lado da alternativa = candidata** (pode ser a certa, mas não tenho certeza; é meu método de eliminação, para não reler o que já descartei) · "?" = **não sei o conteúdo**: o assunto inteiro da questão ou o ponto específico onde o "?" foi marcado (palavra, item, alternativa). A letra marcada junto é chute. Na correção, tratar como "não sabia" (igual a branco, mesmo se acertar) e usar a posição do "?" para dizer exatamente o que falta estudar. Na correção, tratar resposta com pontinho como **acerto com dúvida** (não conta para tirar o assunto dos pontos fracos) e, se houver mais de uma candidata, dizer qual pista levaria à certa.
-
-**PDF anotado direto (sem `.okular`):** o Okular também pode salvar as anotações dentro do próprio PDF (anotações `Ink`). No Windows, sem Python, renderizar com Node + `pdfjs-dist` + `@napi-rs/canvas` instalados no scratchpad (`annotationMode: ENABLE`).
 
 ---
 
