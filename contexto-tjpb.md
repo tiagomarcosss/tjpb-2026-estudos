@@ -1,6 +1,6 @@
 # Contexto de Estudo · TJPB 2026
 
-**Atualizado em:** 30/11/2026, noite (Anki no almoço; **bloco de hash corrigido: 6/8, hash sai da fila**; teoria do H parte 1 enviada; Simulado 03 fica para esta semana; boleto pago) · **Semana do plano:** 6
+**Atualizado em:** 01/12/2026, noite (**bloco de POO gerado: 15 questões, diagnóstico, respostas amanhã**; `.okular` deixou de ser usado: resposta no chat ou anotada direto no PDF) · **Semana do plano:** 6
 
 > Arquivo substituído toda semana. Regras estudadas ficam em "regras-tjpb". Plano e conteúdo por semana ficam em "plano-tjpb".
 
@@ -356,7 +356,7 @@
 
 | # | Item | Nível | Situação |
 |---|---|---|---|
-| → | **POO** (Semana 3) | 🔴 | **Próximo de Específicas** (fila vazia desde 30/11; segue o plano da Semana 3: POO → SOLID → GoF). Composição × agregação entra aqui. Depois, Semana 4 (relacional e SQL) |
+| → | **POO** (Semana 3) | 🔴 | **Bloco diagnóstico gerado em 01/12** ([[2026-12-01_Semana-06_Bloco-01_POO]], 15 questões, sem teoria: viu na faculdade). **Falta: respostas + correção** (teoria só dos erros e dúvidas, na correção). Composição × agregação entra aqui. Depois: SOLID → GoF → Semana 4 (relacional e SQL) |
 
 - ✅ **Hash saiu da fila em 30/11** (teoria de 11/11 + revisão no chat + bloco 6/8; chave mutável no Python e conferir a ordem da lista contra o rascunho ficam como ponto fraco).
 
@@ -412,7 +412,8 @@
 | Ter 24/11 | Ler a correção do Simulado 03. Almoço: 🔴 teoria do H, parte 1. 19h: 🔴 bloco de hash. 20h: POO |
 | 24–29/11 | ⏸️ Sem registro (Anki em 25/11). Simulado 03 não feito: fica para esta semana (30/11–06/12) |
 | Seg 30/11 | ✅ Almoço: Anki (61). ✅ 19h: 🔴 bloco de hash (**6/8**; hash saiu da fila). 20h: 🔴 teoria do H, parte 1 (enviada no chat) + 3 questões de fixação. 22:40: refazer Q1 e Q7 do hash sem olhar + regras de 30/11, 16/11 e 30/10 + Anki |
-| Ter 01/12 | Almoço: 🔴 teoria do H, parte 2 (tipologia e narrador), se a parte 1 tiver saído na segunda. 19h: 🔴 **POO** (teoria). 20h: bloco de POO. Escolher o dia do **Simulado 03 + Discursiva 02** nesta semana |
+| Ter 01/12 | ✅ Noite: **bloco de POO gerado** (15 questões, diagnóstico; sem teoria, a pedido). Teve que sair: responde amanhã. Teoria do H, parte 2: sem registro |
+| Qua 02/12 | Mandar as respostas do **bloco de POO** (chat ou PDF anotado) → correção. Almoço: 🔴 teoria do H, parte 2 (se não saiu). Depois de POO: SOLID. Escolher o dia do **Simulado 03 + Discursiva 02** nesta semana |
 
 - **Almoço (Português · Módulo 0 de base, combinado em 28/10; virou fila em 04/11):** A1 ✅ 28/10 · A2 ✅ 30/10 · B1 + B2 ✅ 05/11 · A3 ✅ 06/11 · B3 ✅ 09/11 (Módulo 0 concluído). Depois (ordem decidida em 09/11): **G semântica e reescrita (10–13/11) → H texto (16–20/11)** → D concordância (23–27/11) → F pontuação (30/11–04/12) → C período (07–11/12) → E regência, crase e colocação (14–18/12). Questões FGV só depois do Módulo 0; até lá, autorais básicas.
 
